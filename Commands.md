@@ -16,6 +16,8 @@ SB_AM.Commands.your_command = {
         -- Ваш код здесь
     end
 }
+
+return SB_AM.Commands.your_command
 ```
 ❗Важные моменты❗
 * `required = true` означает обязательный аргумент (отмечается звездочкой в GUI)
